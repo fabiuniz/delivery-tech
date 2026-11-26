@@ -182,6 +182,15 @@ render_template "$TEMPLATES_DIR/02-Planejamento/Arquitetura-Tecnica/Especificaca
 render_template "$TEMPLATES_DIR/02-Planejamento/Backlog-Sprints/Product_Backlog.md.tpl" \
                 "$PROJECT_DIR/02-Planejamento/Backlog-Sprints/Product_Backlog.md"
 
+render_template "$TEMPLATES_DIR/02-Planejamento/Backlog-Sprints/User_Stories_Detalhadas.md.tpl" \
+                "$PROJECT_DIR/02-Planejamento/Backlog-Sprints/User_Stories_Detalhadas.md"
+
+render_template "$TEMPLATES_DIR/02-Planejamento/Backlog-Sprints/Story_Mapping_Roadmap.md.tpl" \
+                "$PROJECT_DIR/02-Planejamento/Backlog-Sprints/Story_Mapping_Roadmap.md"
+
+render_template "$TEMPLATES_DIR/02-Planejamento/Acompanhamento/Sprint_01_Daily_Gestao_Visual.md.tpl" \
+                "$PROJECT_DIR/02-Planejamento/Acompanhamento/Sprint_01_Daily_Gestao_Visual.md"
+
 render_template "$TEMPLATES_DIR/02-Planejamento/Riscos/Registro_Riscos.md.tpl" \
                 "$PROJECT_DIR/02-Planejamento/Riscos/Registro_Riscos.md"
 
