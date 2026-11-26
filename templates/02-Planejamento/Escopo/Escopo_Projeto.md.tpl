@@ -1,4 +1,5 @@
 <!-- [Seq: 03] Declaração de Escopo -->
+<!-- [Onde Publicar]: Confluence (Espaço: DeliveryTech > 02. Planejamento > Escopo do Projeto e EAP/WBS) | Jira (Base para criação de Epics no Backlog) | AVA (Complemento Encontro 02/04) -->
 # Declaração de Escopo do Projeto — $PROJECT_NAME
 **Curso:** $COURSE_NAME  
 **Gerente de Projetos:** $PROJECT_MANAGER

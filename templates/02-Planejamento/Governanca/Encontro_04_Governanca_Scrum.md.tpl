@@ -1,4 +1,5 @@
 <!-- [Seq: 02] Governança Ágil -->
+<!-- [Onde Publicar]: Confluence (Espaço: DeliveryTech > 02. Planejamento > Governança Ágil, Papéis, Cerimônias e DoD/DoR) | Jira (Configuração de Board Scrum, Workflows e Papéis) | AVA (Encontro 04 - Prática 01) -->
 # Encontro 04 - Governança Ágil e Estruturação do Scrum ($PROJECT_NAME)
 **Gerente de Projetos:** $PROJECT_MANAGER  
 **Curso:** $COURSE_NAME  

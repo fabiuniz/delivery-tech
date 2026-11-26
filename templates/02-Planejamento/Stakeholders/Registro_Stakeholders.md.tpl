@@ -1,4 +1,5 @@
 <!-- [Seq: 07] Registro de Stakeholders -->
+<!-- [Onde Publicar]: Confluence (Espaço: DeliveryTech > 02. Planejamento > Registro de Stakeholders & Matriz Poder x Interesse) | Miro (Mapa de Stakeholders) | AVA (Encontro 26 - Gestão de Stakeholders) -->
 # Registro e Matriz de Stakeholders — $PROJECT_NAME
 **Curso:** $COURSE_NAME  
 **Gerente de Projetos:** $PROJECT_MANAGER  

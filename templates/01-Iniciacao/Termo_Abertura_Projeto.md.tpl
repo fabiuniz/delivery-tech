@@ -1,4 +1,5 @@
 <!-- [Seq: 01] Documento Inicial -->
+<!-- [Onde Publicar]: Confluence (Espaço: DeliveryTech > 01. Iniciação > Termo de Abertura - TAP) | Jira (Configuração inicial do Projeto / Epic raiz) | AVA (Encontro 02 - Iniciação Projeto Delivery) -->
 📄 TERMO DE ABERTURA DO PROJETO (TAP) — $PROJECT_NAME
 **Curso:** $COURSE_NAME  
 **Versão:** 1.0 | **Status:** Rascunho / Em aprovação  

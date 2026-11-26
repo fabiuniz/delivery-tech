@@ -188,8 +188,20 @@ render_template "$TEMPLATES_DIR/02-Planejamento/Backlog-Sprints/User_Stories_Det
 render_template "$TEMPLATES_DIR/02-Planejamento/Backlog-Sprints/Story_Mapping_Roadmap.md.tpl" \
                 "$PROJECT_DIR/02-Planejamento/Backlog-Sprints/Story_Mapping_Roadmap.md"
 
+render_template "$TEMPLATES_DIR/02-Planejamento/Backlog-Sprints/Sprint_01_Planning.md.tpl" \
+                "$PROJECT_DIR/02-Planejamento/Backlog-Sprints/Sprint_01_Planning.md"
+
 render_template "$TEMPLATES_DIR/02-Planejamento/Acompanhamento/Sprint_01_Daily_Gestao_Visual.md.tpl" \
                 "$PROJECT_DIR/02-Planejamento/Acompanhamento/Sprint_01_Daily_Gestao_Visual.md"
+
+render_template "$TEMPLATES_DIR/02-Planejamento/Acompanhamento/Registro_Impedimentos.md.tpl" \
+                "$PROJECT_DIR/02-Planejamento/Acompanhamento/Registro_Impedimentos.md"
+
+render_template "$TEMPLATES_DIR/02-Planejamento/Acompanhamento/Sprint_01_Review_Demonstracao.md.tpl" \
+                "$PROJECT_DIR/02-Planejamento/Acompanhamento/Sprint_01_Review_Demonstracao.md"
+
+render_template "$TEMPLATES_DIR/02-Planejamento/Acompanhamento/Sprint_01_Retrospectiva.md.tpl" \
+                "$PROJECT_DIR/02-Planejamento/Acompanhamento/Sprint_01_Retrospectiva.md"
 
 render_template "$TEMPLATES_DIR/02-Planejamento/Riscos/Registro_Riscos.md.tpl" \
                 "$PROJECT_DIR/02-Planejamento/Riscos/Registro_Riscos.md"
