@@ -1,10 +1,10 @@
 <!-- [Seq: 12] Sprint Retrospective e Melhoria Contínua — Sprint 1 -->
-<!-- [Onde Publicar]: Miro (Board: Start/Stop/Continue, 5 Porquês, Ishikawa e Kaizen Board) | Confluence (Espaço: DeliveryTech > 04. Acompanhamento > Sprint 01 - Retrospectiva & PDCA) | Jira (Tasks de Melhoria Contínua KZN-01..05 e atualização do DoD) | AVA (Encontro 16 - Prática 06) -->
+<!-- [Onde Publicar]: Miro (Board: Start/Stop/Continue, 5 Porquês, Ishikawa e Kaizen Board) | Confluence (Espaço: $PROJECT_NAME > 04. Acompanhamento > Sprint 01 - Retrospectiva & PDCA) | Jira (Tasks de Melhoria Contínua KZN-01..05 e atualização do DoD) -->
 # Sprint Retrospective e Melhoria Contínua — Sprint 1: $PROJECT_NAME
-## Prática 06 | Encontro 16 — Sprint Retrospective e Melhoria Contínua
+## Sprint Retrospective e Melhoria Contínua
 
 **Projeto:** $PROJECT_NAME ($PROJECT_CODE)  
-**Curso:** $COURSE_NAME  
+**Contexto / Metodologia:** $COURSE_NAME  
 **Scrum Master / Facilitador:** $PROJECT_MANAGER  
 **Sprint:** 1 (16/11/2026 a 27/11/2026)  
 **Data da Cerimônia:** 27/11/2026 (Duração: 60 minutos)  

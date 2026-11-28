@@ -1,10 +1,10 @@
 <!-- [Seq: 10] Registro de Impedimentos — Sprint 1 -->
-<!-- [Onde Publicar]: Confluence (Espaço: DeliveryTech > 04. Acompanhamento > Registro de Impedimentos IMP001–IMP005) | Jira (Issues marcadas com Flag "Impediment" no Active Sprint) | Miro (Matriz Impacto x Urgência no Board da Daily) | AVA (Encontro 10 - Complemento Prática 04) -->
+<!-- [Onde Publicar]: Confluence (Espaço: $PROJECT_NAME > 04. Acompanhamento > Registro de Impedimentos IMP001–IMP005) | Jira (Issues marcadas com Flag "Impediment" no Active Sprint) | Miro (Matriz Impacto x Urgência no Board da Daily) -->
 # Registro de Impedimentos (Impediment Register) — $PROJECT_NAME
-## Prática 04 | Complemento — Gestão de Impedimentos da Sprint 1
+## Gestão de Impedimentos da Sprint 1
 
 **Projeto:** $PROJECT_NAME ($PROJECT_CODE)  
-**Curso:** $COURSE_NAME  
+**Contexto / Metodologia:** $COURSE_NAME  
 **Scrum Master:** $PROJECT_MANAGER  
 **Sprint:** 1 | **Período:** 16/11/2026 a 27/11/2026  
 **Última Atualização:** Dia 5 de 10 (18/11/2026)

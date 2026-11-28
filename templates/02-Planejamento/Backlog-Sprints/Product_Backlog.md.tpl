@@ -1,7 +1,7 @@
 <!-- [Seq: 05] Product Backlog -->
-<!-- [Onde Publicar]: Jira (Backlog do Projeto: Epics, Stories, Priorização MoSCoW e Story Points) | Confluence (Espaço: DeliveryTech > 03. Backlog e Sprints > Product Backlog Consolidado) | AVA (Encontro 06 - Prática 02) -->
+<!-- [Onde Publicar]: Jira (Backlog do Projeto: Epics, Stories, Priorização MoSCoW e Story Points) | Confluence (Espaço: $PROJECT_NAME > 03. Backlog e Sprints > Product Backlog Consolidado) -->
 # Product Backlog & Planejamento de Sprints — $PROJECT_NAME
-**Curso:** $COURSE_NAME  
+**Contexto / Metodologia:** $COURSE_NAME  
 **Gerente de Projetos:** $PROJECT_MANAGER  
 
 ## Módulo 1: Início e Estrutura Técnica (Sprints 1 a 4)

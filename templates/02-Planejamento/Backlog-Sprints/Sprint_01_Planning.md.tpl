@@ -1,10 +1,10 @@
 <!-- [Seq: 09] Sprint Planning — Sprint 1 -->
-<!-- [Onde Publicar]: Jira (Sprint 1: Sprint Goal, Capacity, Stories comprometidas e Subtasks) | Confluence (Espaço: DeliveryTech > 03. Backlog e Sprints > Sprint 01 - Planning) | Miro (Board de Planning Poker / Capacity) | AVA (Encontro 08 - Prática 03) -->
+<!-- [Onde Publicar]: Jira (Sprint 1: Sprint Goal, Capacity, Stories comprometidas e Subtasks) | Confluence (Espaço: $PROJECT_NAME > 03. Backlog e Sprints > Sprint 01 - Planning) | Miro (Board de Planning Poker / Capacity) -->
 # Sprint Planning — Sprint 1: $PROJECT_NAME
-## Prática 03 | Sprint Planning e Estimativas — Planejamento Ágil Eficaz
+## Sprint Planning e Estimativas — Planejamento Ágil
 
 **Projeto:** $PROJECT_NAME ($PROJECT_CODE)  
-**Curso:** $COURSE_NAME  
+**Contexto / Metodologia:** $COURSE_NAME  
 **Scrum Master / Gerente de Projetos:** $PROJECT_MANAGER  
 **Duração da Sprint:** 2 semanas — 10 dias úteis (16/11/2026 a 27/11/2026)  
 **Metodologia:** Scrum Framework — Sprint Planning Meeting (Partes 1 e 2)
@@ -179,7 +179,7 @@ US001 (Cadastro) ──→ PRÉ-REQUISITO ──→ US002 (Login/JWT)
 | T001.1 (Diana) | | | | |
 | T001.9 (Eduardo) | | | | |
 
-> **WIP Limits (após ajuste Prática 04):** Doing $\le 4$ | Review $\le 2$ | Testing $\le 3$
+> **WIP Limits (após ajuste de fluxo):** Doing $\le 4$ | Review $\le 2$ | Testing $\le 3$
 
 ---
 

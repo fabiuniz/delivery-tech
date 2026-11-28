@@ -1,7 +1,7 @@
 <!-- [Seq: 01] Documento Inicial -->
-<!-- [Onde Publicar]: Confluence (Espaço: DeliveryTech > 01. Iniciação > Termo de Abertura - TAP) | Jira (Configuração inicial do Projeto / Epic raiz) | AVA (Encontro 02 - Iniciação Projeto Delivery) -->
+<!-- [Onde Publicar]: Confluence (Espaço: $PROJECT_NAME > 01. Iniciação > Termo de Abertura - TAP) | Jira (Configuração inicial do Projeto / Epic raiz) -->
 📄 TERMO DE ABERTURA DO PROJETO (TAP) — $PROJECT_NAME
-**Curso:** $COURSE_NAME  
+**Contexto / Metodologia:** $COURSE_NAME  
 **Versão:** 1.0 | **Status:** Rascunho / Em aprovação  
 
 ## 1. Identificação do projeto
@@ -10,7 +10,7 @@
 | **Nome do projeto** | $PROJECT_NAME — Sistema Inteligente |
 | **Código** | $PROJECT_CODE |
 | **Gerente do projeto** | $PROJECT_MANAGER |
-| **Patrocinador** | Programa Qualifica SP / Fundação FAT |
+| **Patrocinador** | Diretoria Executiva / Sponsor ($PROJECT_NAME) |
 | **Data de elaboração** | 09/11/2026 |
 | **Previsão de início** | $START_DATE |
 | **Previsão de término** | $END_DATE |
@@ -47,14 +47,14 @@ Desenvolver e implantar uma plataforma digital funcional, segura e escalável co
 ## 7. Cronograma de alto nível (Macro das 16 Práticas)
 | Marco / Prática | Data prevista |
 | :--- | :--- |
-| **Prática 0:** Iniciação do Projeto e Estruturação | Semana 1 |
-| **Prática 1 a 4:** Arquitetura, Modelagem e Cadastro | Semanas 2 a 5 |
-| **Prática 5 a 8:** Autenticação, Transações e Monitoramento | Semanas 6 a 9 |
-| **Prática 9 a 12:** Validações, Painel Admin e Testes | Semanas 10 a 13 |
-| **Prática 13 a 16:** Ajustes Finais, Deploy e Apresentação | Semanas 14 a 16 (Término em $END_DATE) |
+| **Fase 1 (Iniciação):** Iniciação do Projeto e Estruturação | Semana 1 |
+| **Fase 2 (Arquitetura e Core):** Arquitetura, Modelagem e Cadastro | Semanas 2 a 5 |
+| **Fase 3 (Segurança e Pagamentos):** Autenticação, Transações e Monitoramento | Semanas 6 a 9 |
+| **Fase 4 (Testes, CI/CD e Go-Live):** Validações, Painel Admin e Testes | Semanas 10 a 13 |
+| **Fase 5 (Go-Live):** Ajustes Finais, Deploy e Apresentação | Semanas 14 a 16 (Término em $END_DATE) |
 
 ## 8. Orçamento estimado
-- **Orçamento autorizado ou estimado:** R$ 0,00 (Projeto Educacional / Qualifica SP)
+- **Orçamento autorizado ou estimado:** A definir conforme plano de infraestrutura e equipe ($PROJECT_NAME)
 - **Principais custos:** Horas da equipe (PO, SM, Devs), ferramentas (Spring Boot, Jira, GitHub) e infraestrutura.
 
 ## 9. Premissas e restrições
@@ -76,5 +76,5 @@ O gerente de projetos ($PROJECT_MANAGER) tem autoridade para coordenar o planeja
 ## 13. Aprovação
 | Responsável | Decisão | Data |
 | :--- | :--- | :--- |
-| **Patrocinador (Qualifica SP / FAT)** | Aprovado | 09/11/2026 |
+| **Patrocinador / Sponsor ($PROJECT_NAME)** | Aprovado | 09/11/2026 |
 | **Gerente do projeto ($PROJECT_MANAGER)** | Ciência | 09/11/2026 |

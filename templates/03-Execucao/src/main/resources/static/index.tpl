@@ -121,7 +121,7 @@
 
     <!-- Rodapé -->
     <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-500">
-        <p>Delivery-tech • Gestão de Projetos de TI (Qualifica São Paulo / Fundação FAT — Turma T9) • Gerente: Fabiano Rocha</p>
+        <p>$PROJECT_NAME • $BUSINESS_SEGMENT • Responsável: $PROJECT_MANAGER</p>
     </footer>
 
     <!-- Script de Integração com a API Spring Boot -->

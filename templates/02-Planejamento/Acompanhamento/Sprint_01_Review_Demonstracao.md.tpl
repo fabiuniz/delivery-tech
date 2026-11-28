@@ -1,10 +1,10 @@
 <!-- [Seq: 11] Sprint Review e Demonstração do Produto — Sprint 1 -->
-<!-- [Onde Publicar]: Confluence (Espaço: DeliveryTech > 04. Acompanhamento > Sprint 01 - Review & Ata de Demonstração) | Jira (Relatório da Sprint / Velocity Chart + Novas Stories do Feedback) | Miro (Board de Feedback dos Stakeholders) | AVA (Encontro 14 - Prática 05) -->
+<!-- [Onde Publicar]: Confluence (Espaço: $PROJECT_NAME > 04. Acompanhamento > Sprint 01 - Review & Ata de Demonstração) | Jira (Relatório da Sprint / Velocity Chart + Novas Stories do Feedback) | Miro (Board de Feedback dos Stakeholders) -->
 # Sprint Review e Demonstração do Produto — Sprint 1: $PROJECT_NAME
-## Prática 05 | Encontro 14 — Sprint Review e Demonstração do Produto
+## Sprint Review e Demonstração do Produto
 
 **Projeto:** $PROJECT_NAME ($PROJECT_CODE)  
-**Curso:** $COURSE_NAME  
+**Contexto / Metodologia:** $COURSE_NAME  
 **Scrum Master / Facilitador:** $PROJECT_MANAGER  
 **Sprint:** 1 (2 semanas — 16/11/2026 a 27/11/2026)  
 **Data da Cerimônia:** 26/11/2026 (Duração: 60 minutos)  

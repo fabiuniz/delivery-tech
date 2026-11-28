@@ -1,4 +1,4 @@
-﻿<!-- [Onde Publicar]: Jira (Backlog do Projeto: Espelho alternativo/versão B para importação de Stories) | Confluence (Espaço: DeliveryTech > 03. Backlog e Sprints > Product Backlog - Versão B) -->
+﻿<!-- [Onde Publicar]: Jira (Backlog do Projeto: Espelho alternativo/versão B para importação de Stories) | Confluence (Espaço: $PROJECT_NAME > 03. Backlog e Sprints > Product Backlog - Versão B) -->
 📦 Product Backlog & User Stories — DeliveryTech
 Projeto: DeliveryTech
 

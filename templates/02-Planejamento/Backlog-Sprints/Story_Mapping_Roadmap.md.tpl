@@ -1,9 +1,9 @@
 <!-- [Seq: 07] User Story Mapping & Roadmap Estratégico de Releases -->
-<!-- [Onde Publicar]: Miro (Board: User Story Mapping & Roadmap de Releases MVP/V1/V2) | Confluence (Espaço: DeliveryTech > 03. Backlog e Sprints > Story Mapping & Roadmap) | Jira (Timeline / Releases) | AVA (Encontro 06 - Prática 02) -->
+<!-- [Onde Publicar]: Miro (Board: User Story Mapping & Roadmap de Releases MVP/V1/V2) | Confluence (Espaço: $PROJECT_NAME > 03. Backlog e Sprints > Story Mapping & Roadmap) | Jira (Timeline / Releases) -->
 # User Story Mapping & Roadmap Estratégico de Releases — $PROJECT_NAME
 
 **Projeto:** $PROJECT_NAME ($PROJECT_CODE)  
-**Curso:** $COURSE_NAME  
+**Contexto / Metodologia:** $COURSE_NAME  
 **Líder / Gerente de Projetos:** $PROJECT_MANAGER  
 **Segmento:** $BUSINESS_SEGMENT  
 **Metodologia:** Story Mapping de Jeff Patton & Planejamento por Ondas Sucessivas (*Rolling Wave Planning*)

@@ -1,7 +1,7 @@
 <!-- [Seq: 04] Arquitetura Técnica -->
-<!-- [Onde Publicar]: Confluence (Espaço: DeliveryTech > 02. Planejamento > Arquitetura Técnica & Stack) | Jira (Anexo técnico de referência nas Stories de Infra/Backend) | Git/Repositório (Docs de Arquitetura) -->
+<!-- [Onde Publicar]: Confluence (Espaço: $PROJECT_NAME > 02. Planejamento > Arquitetura Técnica & Stack) | Jira (Anexo técnico de referência nas Stories de Infra/Backend) | Git/Repositório (Docs de Arquitetura) -->
 # Especificação da Arquitetura Técnica — $PROJECT_NAME
-**Curso:** $COURSE_NAME  
+**Contexto / Metodologia:** $COURSE_NAME  
 **Gerente de Projetos:** $PROJECT_MANAGER  
 
 ## 1. Visão Geral da Arquitetura

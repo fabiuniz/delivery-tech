@@ -40,7 +40,7 @@ if [ ! -f "$CONFIG_FILE" ]; then
 # ==============================================================================
 # - PROJECT_NAME: Nome oficial do produto ou startup (usado em títulos e no pom.xml).
 # - PROJECT_DIR: Nome da pasta raiz onde o projeto será criado fisicamente no disco.
-# - COURSE_NAME: Nome completo da disciplina, instituição e turma.
+# - COURSE_NAME: Contexto, organização ou metodologia do projeto (ex: "Gestão Ágil — Scrum + Kanban").
 # - PROJECT_CODE: Código identificador formal do projeto nos relatórios.
 # - PROJECT_MANAGER: Nome do Gerente do Projeto ou líder responsável pela entrega.
 # - START_DATE: Data de início das atividades (formato: DD/MM/AAAA).
@@ -98,7 +98,7 @@ set +a
 # ==============================================================================
 export PROJECT_NAME="${PROJECT_NAME:-Delivery-tech}"
 export PROJECT_DIR="${PROJECT_DIR:-delivery-tech-complete}"
-export COURSE_NAME="${COURSE_NAME:-Gestão de Projetos de TI (Qualifica São Paulo / Fundação FAT — Turma T9)}"
+export COURSE_NAME="${COURSE_NAME:-Gestão Ágil de Projetos (Scrum + Kanban + DevOps)}"
 export PROJECT_CODE="${PROJECT_CODE:-QSP-GPTI-T9-Delivery}"
 export PROJECT_MANAGER="${PROJECT_MANAGER:-Fabiano Rocha}"
 export START_DATE="${START_DATE:-05/11/2026}"
@@ -152,13 +152,34 @@ render_template() {
 
     # Arquivos de documentação Markdown (.md) e texto recebem o cabeçalho UTF-8 BOM (\xef\xbb\xbf)
     # Isso garante compatibilidade 100% nativa com ferramentas Windows (Word, Notepad, PowerShell, Office)
+    local add_bom="0"
     if [[ "$dest_path" == *.md ]] || [[ "$dest_path" == *.txt ]] || [[ "$dest_path" == *.doc ]]; then
-        printf '\xef\xbb\xbf' > "$dest_path"
-        envsubst "$CFG_VARS" < "$tpl_path" >> "$dest_path"
+        add_bom="1"
+    fi
+
+    # Substituição 100% UTF-8 via Perl (nativo no Git Bash) ou Python real (ignora atalho da Microsoft Store no Windows)
+    if command -v perl >/dev/null 2>&1; then
+        if [ "$add_bom" = "1" ]; then printf '\xef\xbb\xbf' > "$dest_path"; else : > "$dest_path"; fi
+        perl -pe 's/\$\{?(PROJECT_NAME|PROJECT_DIR|COURSE_NAME|PROJECT_CODE|PROJECT_MANAGER|START_DATE|END_DATE|BUSINESS_SEGMENT|TARGET_AUDIENCE|VALUE_PROPOSITION|OUT_OF_SCOPE_DEF|PACKAGE_BASE|PACKAGE_PATH|GROUP_ID|ARTIFACT_ID|MAIN_ENTITY_TABLE|MAIN_ENTITY|SERVER_PORT|ENDPOINT_NAME|APPLICATION_NAME)\b\}?/exists $ENV{$1} ? $ENV{$1} : $&/ge' "$tpl_path" >> "$dest_path"
+    elif (command -v python3 >/dev/null 2>&1 && python3 -c "import sys" >/dev/null 2>&1) || (command -v python >/dev/null 2>&1 && python -c "import sys" >/dev/null 2>&1); then
+        local py_bin="python"
+        if command -v python3 >/dev/null 2>&1 && python3 -c "import sys" >/dev/null 2>&1; then py_bin="python3"; fi
+        "$py_bin" -c "
+import os, re, sys
+tpl_path, dest_path, add_bom = sys.argv[1], sys.argv[2], sys.argv[3] == '1'
+vars_list = ['PROJECT_NAME','PROJECT_DIR','COURSE_NAME','PROJECT_CODE','PROJECT_MANAGER','START_DATE','END_DATE','BUSINESS_SEGMENT','TARGET_AUDIENCE','VALUE_PROPOSITION','OUT_OF_SCOPE_DEF','PACKAGE_BASE','PACKAGE_PATH','GROUP_ID','ARTIFACT_ID','MAIN_ENTITY_TABLE','MAIN_ENTITY','SERVER_PORT','ENDPOINT_NAME','APPLICATION_NAME']
+text = open(tpl_path, 'rb').read().decode('utf-8')
+pattern = re.compile(r'\\\$(?:\{(' + '|'.join(vars_list) + r')\}|(' + '|'.join(vars_list) + r')(?![A-Za-z0-9_]))')
+text = pattern.sub(lambda m: os.environ.get(m.group(1) or m.group(2), m.group(0)), text)
+open(dest_path, 'wb').write((b'\xef\xbb\xbf' if add_bom else b'') + text.encode('utf-8'))
+" "$tpl_path" "$dest_path" "$add_bom"
     else
-        # Código-fonte Java, XML, properties e scripts (.sh) permanecem UTF-8 sem BOM
-        # (compatibilidade com Maven, javac e bash — BOM quebra o shebang #!/bin/bash)
-        envsubst "$CFG_VARS" < "$tpl_path" > "$dest_path"
+        if [ "$add_bom" = "1" ]; then
+            printf '\xef\xbb\xbf' > "$dest_path"
+            envsubst "$CFG_VARS" < "$tpl_path" >> "$dest_path"
+        else
+            envsubst "$CFG_VARS" < "$tpl_path" > "$dest_path"
+        fi
     fi
 
     echo "📄 Gerado a partir de template: $dest_path"
@@ -244,6 +265,27 @@ render_template "$TEMPLATES_DIR/03-Execucao/src/main/java/Application.java.tpl" 
 
 render_template "$TEMPLATES_DIR/README.md.tpl" \
                 "$PROJECT_DIR/README.md"
+
+# ==============================================================================
+# 3. RENDERIZAÇÃO DO CONTEXTO INDEPENDENTE DE IA (.ai-context/)
+# ==============================================================================
+render_template "$TEMPLATES_DIR/.ai-context/01-project-overview.md.tpl" \
+                "$PROJECT_DIR/.ai-context/01-project-overview.md"
+
+render_template "$TEMPLATES_DIR/.ai-context/02-product-backlog.md.tpl" \
+                "$PROJECT_DIR/.ai-context/02-product-backlog.md"
+
+render_template "$TEMPLATES_DIR/.ai-context/03-current-sprint.md.tpl" \
+                "$PROJECT_DIR/.ai-context/03-current-sprint.md"
+
+render_template "$TEMPLATES_DIR/.ai-context/04-ai-system-prompt.md.tpl" \
+                "$PROJECT_DIR/.ai-context/04-ai-system-prompt.md"
+
+render_template "$TEMPLATES_DIR/.ai-context/05-jira-export-guide.md.tpl" \
+                "$PROJECT_DIR/.ai-context/05-jira-export-guide.md"
+
+render_template "$TEMPLATES_DIR/.ai-context/06-ai-system-core.md.tpl" \
+                "$PROJECT_DIR/.ai-context/06-ai-system-core.md"
 
 echo "✨ Orquestração concluída com sucesso para o projeto '$PROJECT_NAME'!"
 

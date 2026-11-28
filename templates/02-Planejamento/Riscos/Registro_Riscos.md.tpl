@@ -1,7 +1,7 @@
 <!-- [Seq: 06] Registro de Riscos -->
-<!-- [Onde Publicar]: Confluence (Espaço: DeliveryTech > 02. Planejamento > Registro de Riscos e Matriz de Probabilidade x Impacto) | Jira (Issues do tipo Risk / Labels de Risco vinculadas às Epics) | AVA (Encontro 28 - Gestão de Riscos) -->
+<!-- [Onde Publicar]: Confluence (Espaço: $PROJECT_NAME > 02. Planejamento > Registro de Riscos e Matriz de Probabilidade x Impacto) | Jira (Issues do tipo Risk / Labels de Risco vinculadas às Epics) -->
 # Matriz de Registro e Gestão de Riscos — $PROJECT_NAME
-**Curso:** $COURSE_NAME  
+**Contexto / Metodologia:** $COURSE_NAME  
 **Gerente de Projetos:** $PROJECT_MANAGER  
 
 | ID | Descrição do Risco | Categoria | Probabilidade | Impacto | Nível de Severidade | Estratégia de Mitigação |

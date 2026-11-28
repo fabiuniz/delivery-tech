@@ -2,7 +2,7 @@
 # ==============================================================================
 # up.sh — Script de Build e Execucao: $PROJECT_NAME
 # Projeto : $PROJECT_CODE
-# Curso   : $COURSE_NAME
+# Contexto: $COURSE_NAME
 # Gerado  : $(date +"%d/%m/%Y")
 # ==============================================================================
 # USO: bash up.sh [--clean] [--skip-build] [--port PORTA]

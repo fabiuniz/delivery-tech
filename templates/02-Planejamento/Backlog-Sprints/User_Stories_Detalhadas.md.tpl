@@ -1,9 +1,9 @@
 <!-- [Seq: 06] Catálogo Detalhado de User Stories & Critérios de Aceite -->
-<!-- [Onde Publicar]: Jira (Descrição e Critérios de Aceitação dentro de cada Issue/User Story US001–US011) | Confluence (Espaço: DeliveryTech > 03. Backlog e Sprints > Catálogo de User Stories) | AVA (Encontro 06 - Prática 02) -->
+<!-- [Onde Publicar]: Jira (Descrição e Critérios de Aceitação dentro de cada Issue/User Story US001–US011) | Confluence (Espaço: $PROJECT_NAME > 03. Backlog e Sprints > Catálogo de User Stories) -->
 # Catálogo Detalhado de User Stories & Critérios de Aceite — $PROJECT_NAME
 
 **Projeto:** $PROJECT_NAME ($PROJECT_CODE)  
-**Curso:** $COURSE_NAME  
+**Contexto / Metodologia:** $COURSE_NAME  
 **Líder / Gerente de Projetos:** $PROJECT_MANAGER  
 **Segmento de Negócio:** $BUSINESS_SEGMENT  
 **Público-Alvo:** $TARGET_AUDIENCE  

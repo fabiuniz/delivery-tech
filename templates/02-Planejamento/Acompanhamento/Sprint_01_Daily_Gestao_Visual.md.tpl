@@ -1,10 +1,10 @@
 <!-- [Seq: 08] Acompanhamento da Sprint 01: Daily Scrum, Gestão Visual & Replanning -->
-<!-- [Onde Publicar]: Jira (Active Sprint Board / Burndown Chart / Flags de Impedimento) | Miro (Quadro Kanban Visual da Daily + Checklist) | Confluence (Espaço: DeliveryTech > 04. Acompanhamento > Sprint 01 - Daily & Gestão Visual) | AVA (Encontro 10 - Prática 04) -->
+<!-- [Onde Publicar]: Jira (Active Sprint Board / Burndown Chart / Flags de Impedimento) | Miro (Quadro Kanban Visual da Daily + Checklist) | Confluence (Espaço: $PROJECT_NAME > 04. Acompanhamento > Sprint 01 - Daily & Gestão Visual) -->
 # Relatório de Acompanhamento da Sprint 01 — $PROJECT_NAME
-## Execução, Daily Scrum, Gestão Visual & Replanning (Prática 04)
+## Execução, Daily Scrum, Gestão Visual & Replanning
 
 **Projeto:** $PROJECT_NAME ($PROJECT_CODE)  
-**Curso:** $COURSE_NAME  
+**Contexto / Metodologia:** $COURSE_NAME  
 **Gerente de Projetos / Scrum Master:** $PROJECT_MANAGER  
 **Marco Temporal:** Dia 5 de 10 (50% do tempo decorrido da Sprint 1)  
 **Sprint Goal Original:** *"Cliente pode se cadastrar, fazer login e ver restaurantes disponíveis"*  
