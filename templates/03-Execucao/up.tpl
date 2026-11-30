@@ -1,6 +1,6 @@
 #!/bin/bash
 # ==============================================================================
-# up.sh — Script de Build e Execucao: $PROJECT_NAME
+# up.sh - Script de Build e Execucao: $PROJECT_NAME
 # Projeto : $PROJECT_CODE
 # Contexto: $COURSE_NAME
 # Gerado  : $(date +"%d/%m/%Y")
@@ -20,8 +20,9 @@ clear
 # =====================================================================
 CLEAN_BUILD=false
 SKIP_BUILD=false
-APP_PORT="$SERVER_PORT"
+APP_PORT="${APP_PORT:-${SERVER_PORT}}"
 IP_HOST="vmlinuxd"
+JAR_FILE="target/$ARTIFACT_ID-1.0.0-SNAPSHOT.jar"
 
 while [[ $# -gt 0 ]]; do
     case "$1" in
@@ -35,8 +36,6 @@ done
 # =====================================================================
 # 1. Configuracoes (preenchidas automaticamente pelo MakeProject.sh)
 # =====================================================================
-APP_PORT="${APP_PORT:-$SERVER_PORT}"
-JAR_FILE="target/$ARTIFACT_ID-1.0.0-SNAPSHOT.jar"
 
 echo "=============================================================="
 echo "  [INFO] $PROJECT_NAME - Script de Inicializacao"
